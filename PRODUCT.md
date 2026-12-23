@@ -58,7 +58,8 @@ un rubro complejo, con contexto suficiente para proponerle un sistema.
   envíos trazables entre depósito y locales; alertas por prioridad y Eventos IA
   (sugerencias de compra, pronósticos, patrones detectados, predicción de
   quiebre de stock, anomalías); reportes con análisis generado por IA; chat en
-  lenguaje natural sobre los datos; fichadas con geolocalización, turnos y
+  lenguaje natural sobre los datos; fichadas por local (con código,
+  sin GPS), turnos y
   planilla de horas; roles y permisos por área; integraciones con ARCA,
   Mercado Pago, Payway y WhatsApp.
 - **Lo que todavía no existe.** No hay un cliente de petróleo, gas, minería o

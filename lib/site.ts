@@ -25,7 +25,7 @@ export const ERP_FEATURES = [
   { icon: "wallet", label: "Caja, arqueo y cierre" },
   { icon: "package", label: "Stock por local" },
   { icon: "receipt-text", label: "Facturación electrónica ARCA" },
-  { icon: "chart-column", label: "Reportes por día de negocio" },
+  { icon: "chart-column", label: "Reportes por día y por local" },
 ] as const;
 
 /**

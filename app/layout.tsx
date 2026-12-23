@@ -83,7 +83,7 @@ const jsonLd = {
       operatingSystem: "Web",
       url: "https://novaerp.com.ar",
       description:
-        "Sistema de gestión para restaurantes, cafeterías, hoteles y comercios: punto de venta con mesas y comandas, pantalla de cocina, stock por local, caja y cierres, facturación electrónica ARCA, fidelización y reportes por día de negocio.",
+        "Sistema de gestión para restaurantes, cafeterías, hoteles y comercios: punto de venta con mesas y comandas, pantalla de cocina, stock por local, caja y cierres, facturación electrónica ARCA, fidelización y reportes por día y por local.",
       publisher: { "@id": `${SITE_URL}/#org` },
     },
   ],
