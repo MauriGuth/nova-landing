@@ -125,8 +125,7 @@ export default function HomePage() {
             <Reveal>
               <p className="lead mt-4 max-w-[62ch]">
                 NovaERP es el núcleo que hoy opera en producción. NovaStay,
-                NovaPoints y Jarvis trabajan sobre los mismos datos: lo que se
-                carga una vez, se ve en todos lados. Sobre ese mismo núcleo
+                NovaPoints y Jarvis se conectan con él. Sobre ese mismo núcleo
                 armamos tu sistema.
               </p>
             </Reveal>
