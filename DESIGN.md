@@ -301,7 +301,7 @@ Un navy profundo con tintas frías y un único índigo que hace todo el trabajo 
 ### Named Rules
 **The One Indigo Rule.** Hay un solo acento. Índigo para acción, foco y énfasis; verde y rojo sólo describen estados. En el diagnóstico, lo que te está costando hoy va en tinta apagada (`ink-2`) con un guion `ink-3`, y lo que cambia con un sistema a medida con IA va en `ink` con un check `accent-ink`: ninguna de las dos columnas toma verde ni rojo. No hay violeta, esmeralda ni naranja decorativos, ni gradientes de texto ni de fondo más allá del resplandor.
 
-**The Lit Mock Rule.** El sistema se muestra en tema claro dentro de un marco oscuro. El mock tiene su propia paleta interna (`#f4f5fa` de fondo, blanco en filas y tarjetas, `#111827` de tinta, `#6b7280` de meta, `#e5e7eb` de borde y divisor, puntos de 6 px en `#6366f1`, el chip "IA" en `#e0e7ff` con texto `#3730a3`, `#047857` para el aviso que llegó a tiempo) y esa paleta no sale del mock. El mock también tiene su propia tipografía de producto (11 a 14 px, un encabezado de columna de 11 px en mayúsculas con 0.04em): es la interfaz que se muestra, no el sistema del sitio.
+**The Lit Mock Rule.** El sistema se muestra en tema claro dentro de un marco oscuro. El mock tiene su propia paleta interna (`#f4f5fa` de fondo, blanco en filas y tarjetas, `#111827` de tinta, `#4b5563` de meta, `#e5e7eb` de borde y divisor, puntos de 6 px en `#6366f1`, el chip "IA" en `#e0e7ff` con texto `#3730a3`, `#047857` para el aviso que llegó a tiempo) y esa paleta no sale del mock. El mock también tiene su propia tipografía de producto (11 a 14 px, un encabezado de columna de 11 px en mayúsculas con 0.04em): es la interfaz que se muestra, no el sistema del sitio.
 
 ## Typography
 
@@ -428,6 +428,6 @@ La "NS" (`components/nova-logo.tsx`) es un SVG inline de 28 px: cuadrado `mark-b
 - **Don't** usar glass fuera de la nav fija, ni sombras en reposo en botones, paneles o filas; la nav no lleva sombra.
 - **Don't** armar grillas de cards iguales ni más de un panel por sección; tampoco 3D. El diagnóstico es riel + un panel, no un carrusel de cards. El único cursor custom permitido es el anillo descripto arriba, pedido por el dueño.
 - **Don't** usar verde para las ventajas ni rojo para las desventajas del diagnóstico: esos colores sólo hablan de éxito y error.
-- **Don't** sacar la paleta interna del mock (`#f4f5fa`, `#111827`, `#6b7280`, `#e5e7eb`, `#e0e7ff` / `#3730a3`, `#047857`) al resto de la página, ni usar `#faf8f4` fuera de la marca.
+- **Don't** sacar la paleta interna del mock (`#f4f5fa`, `#111827`, `#4b5563`, `#e5e7eb`, `#e0e7ff` / `#3730a3`, `#047857`) al resto de la página, ni usar `#faf8f4` fuera de la marca.
 - **Don't** usar Poppins, Inter ni ningún gradiente violeta: el mundo anterior del sitio no existe más.
 - **Don't** escribir "Nova ERP" ni "NovaSolutions": es NovaERP y Nova Solutions, con la "NS" a 28 px.

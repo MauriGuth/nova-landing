@@ -838,6 +838,8 @@ html.cursor-ring--text .pointer-ring__ring, html.cursor-ring--text .pointer-ring
   }
   .big-title {
     transform: none !important;
+    /* Quieto, el título tiene que entrar entero en el contenedor */
+    font-size: clamp(2.75rem, 13vw, 10.75rem);
   }
   .wa-fab {
     animation: none;
