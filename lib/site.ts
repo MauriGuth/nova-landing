@@ -25,7 +25,7 @@ export const ERP_FEATURES = [
   { icon: "wallet", label: "Caja, arqueo y cierre" },
   { icon: "package", label: "Stock por local" },
   { icon: "receipt-text", label: "Facturación electrónica ARCA" },
-  { icon: "chart-column", label: "Reportes por día de negocio" },
+  { icon: "chart-column", label: "Reportes por día y por local" },
 ] as const;
 
 /**
@@ -55,7 +55,7 @@ export const STATS: Stat[] = [
   {
     id: "productos",
     value: 4,
-    label: "productos sobre el mismo núcleo de datos: NovaERP, NovaStay, NovaPoints y Jarvis",
+    label: "productos propios que se conectan: NovaERP, NovaStay, NovaPoints y Jarvis",
     illustration: "tablet",
   },
   {
@@ -97,8 +97,8 @@ export const PRODUCTS: Product[] = [
   {
     id: "novastay",
     name: "NovaStay",
-    value: "El PMS para hoteles que comparte la caja con el restaurante.",
-    body: "Reservas, check-in y check-out. El consumo del restaurante se carga a la habitación y el cierre del día es uno solo.",
+    value: "El sistema para manejar tu hotel, de la reserva al check-out.",
+    body: "Reservas, check-in y check-out. En La Posada del Dinosaurio, además, comparte la caja con el restaurante: el consumo se carga a la habitación.",
     href: "#contacto",
     cta: "Más info",
     illustration: "cama",
@@ -142,7 +142,7 @@ export const REASONS = [
   },
   {
     title: "Hotel y restaurante con una sola caja",
-    body: "En La Posada del Dinosaurio, NovaStay y NovaERP comparten la caja: el consumo del restaurante se carga a la habitación y el cierre del día es uno solo.",
+    body: "En La Posada del Dinosaurio, NovaStay y NovaERP comparten la caja: el consumo del restaurante se carga a la habitación y hay un solo cierre por turno.",
   },
 ];
 

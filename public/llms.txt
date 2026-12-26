@@ -10,7 +10,7 @@
 ## Productos
 
 - [NovaERP](https://novaerp.com.ar): sistema de gestión con punto de venta, stock multi-local, caja y cierres, facturación electrónica ARCA, personal y fichadas, logística, producción, reportes, Eventos IA y Chat Auditor.
-- NovaStay: sistema de gestión hotelera (PMS).
+- NovaStay: sistema de gestión hotelera (PMS) con reservas, check-in y check-out. En La Posada del Dinosaurio está conectado con NovaERP: el consumo del restaurante se carga a la habitación.
 - NovaPoints: fidelización de clientes con app propia.
 - Jarvis: asistente por WhatsApp que responde con los datos reales del negocio.
 - nova-print: impresión local de comandas y tickets.

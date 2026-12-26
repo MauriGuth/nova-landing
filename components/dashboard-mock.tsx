@@ -26,13 +26,13 @@ function Kpi({
 }) {
   return (
     <div className="rounded-lg border border-[#E5E7EB] bg-white px-2.5 py-2.5 sm:px-3">
-      <dt className="text-[11px] text-[#6B7280]">{label}</dt>
+      <dt className="text-[11px] text-[#4B5563]">{label}</dt>
       <dd className="mt-0.5 text-[15px] font-semibold leading-tight tabular-nums sm:text-[17px]">
         {value}
       </dd>
       <dd
         className={`mt-0.5 text-[11px] ${
-          good ? "font-medium text-[#047857]" : "text-[#6B7280]"
+          good ? "font-medium text-[#047857]" : "text-[#4B5563]"
         }`}
       >
         {note}
@@ -60,7 +60,7 @@ export function DashboardMock() {
         <div className="relative rounded-xl bg-[#F4F5FA] p-3 text-[#111827]">
           <div className="flex items-baseline justify-between">
             <span className="text-[13px] font-semibold">Dashboard</span>
-            <span className="text-[11px] text-[#6B7280]">Día de negocio · hoy</span>
+            <span className="text-[11px] text-[#4B5563]">Hoy · todos los locales</span>
           </div>
 
           <dl className="mt-3 grid grid-cols-3 gap-2">
@@ -70,7 +70,7 @@ export function DashboardMock() {
           </dl>
 
           <div className="mt-2 rounded-lg border border-[#E5E7EB] bg-white p-3">
-            <span className="text-[11px] font-medium text-[#6B7280]">
+            <span className="text-[11px] font-medium text-[#4B5563]">
               Ventas · últimos 7 días
             </span>
             <div className="mt-2 flex h-20 items-end gap-1.5" aria-hidden="true">
@@ -84,7 +84,7 @@ export function DashboardMock() {
                 />
               ))}
             </div>
-            <div className="mt-1 grid grid-cols-7 gap-1.5 text-center text-[11px] text-[#6B7280]">
+            <div className="mt-1 grid grid-cols-7 gap-1.5 text-center text-[11px] text-[#4B5563]">
               {BARS.map((b) => (
                 <span key={b.day}>{b.day}</span>
               ))}

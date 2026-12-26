@@ -55,10 +55,16 @@ un rubro complejo, con contexto suficiente para proponerle un sistema.
   hotelero), NovaPoints (fidelización con app propia), Jarvis (asistente por
   WhatsApp con datos reales), nova-print (impresión local).
 - **Capacidades que respaldan la oferta a medida.** Stock por ubicación y
-  envíos trazables entre depósito y locales; alertas por prioridad y Eventos IA
-  (sugerencias de compra, pronósticos, patrones detectados, predicción de
-  quiebre de stock, anomalías); reportes con análisis generado por IA; chat en
-  lenguaje natural sobre los datos; fichadas con geolocalización, turnos y
+  envíos trazables entre depósito y locales; alertas por prioridad (stock bajo
+  o crítico y pagos por vencer); predicción de demanda a 7 días de los
+  productos que se venden, que se genera a pedido, con cuánto comprar y cuánto
+  producir (no calcula insumos de receta); análisis con IA a pedido sobre
+  stock, movimientos, ingresos y pérdidas (no recibe facturación ni el período
+  anterior: no ofrecerlo como comparación); el dashboard compara esta semana
+  con la anterior y el cierre de caja, con el mismo día de la semana anterior;
+  chat en lenguaje natural sobre los datos;
+  fichadas por local (con código,
+  sin GPS), turnos y
   planilla de horas; roles y permisos por área; integraciones con ARCA,
   Mercado Pago, Payway y WhatsApp.
 - **Lo que todavía no existe.** No hay un cliente de petróleo, gas, minería o

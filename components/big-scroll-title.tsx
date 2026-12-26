@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, type ReactNode } from "react";
-import { motion, useScroll, useTransform, useReducedMotion } from "motion/react";
+import { motion, useScroll, useTransform } from "motion/react";
 
 type Props = {
   children: ReactNode;
@@ -17,11 +17,11 @@ type Props = {
  *
  * Es un <h2> real (lo lee el lector de pantalla). El wrap recorta el desborde,
  * así el movimiento nunca genera scroll horizontal de la página. Con
- * prefers-reduced-motion queda quieto: no se aplica la transformación.
+ * prefers-reduced-motion queda quieto: lo anula globals.css. No se decide por
+ * JS porque el servidor no conoce la preferencia y daba un aviso de hidratación.
  */
 export function BigScrollTitle({ children, direction = "left", ghost = false, id }: Props) {
   const ref = useRef<HTMLDivElement>(null);
-  const reduce = useReducedMotion();
 
   const { scrollYProgress } = useScroll({
     target: ref,
@@ -36,7 +36,7 @@ export function BigScrollTitle({ children, direction = "left", ghost = false, id
     <div ref={ref} id={id} className="big-title-wrap scroll-mt-28">
       <motion.h2
         className={`big-title${ghost ? " big-title--ghost" : ""}`}
-        style={reduce ? undefined : { x }}
+        style={{ x }}
       >
         {children}
       </motion.h2>

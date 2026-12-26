@@ -30,24 +30,24 @@ export function SystemMock() {
 
         <div className="rounded-xl bg-[#F4F5FA] p-3 text-[#111827] sm:p-4">
           <div className="flex items-center justify-between px-1">
-            <p className="text-[11px] font-medium uppercase tracking-[0.04em] text-[#6B7280]">
+            <p className="text-[11px] font-medium uppercase tracking-[0.04em] text-[#4B5563]">
               Requerimientos de tu operación
             </p>
-            <p className="text-[11px] text-[#6B7280]">Módulo</p>
+            <p className="text-[11px] text-[#4B5563]">Módulo</p>
           </div>
           <ul className="mt-2 divide-y divide-[#E5E7EB] rounded-lg border border-[#E5E7EB] bg-white">
             {REQUERIMIENTOS.map((r) => (
               <li key={r.label} className="flex items-center gap-3 px-3 py-2.5">
                 <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#6366F1]" aria-hidden="true" />
                 <span className="min-w-0 flex-1 truncate text-[13px] font-medium sm:text-[14px]">{r.label}</span>
-                <span className="hidden text-[12px] text-[#6B7280] sm:inline">{r.modulo}</span>
+                <span className="hidden text-[12px] text-[#4B5563] sm:inline">{r.modulo}</span>
                 {r.ia ? (
                   <span className="inline-flex h-6 items-center gap-1 rounded-md bg-[#E0E7FF] px-2 text-[11px] font-semibold text-[#3730A3]">
                     <Sparkles className="h-3 w-3" strokeWidth={2} aria-hidden="true" />
                     IA
                   </span>
                 ) : (
-                  <span className="inline-flex h-6 items-center rounded-md border border-[#E5E7EB] px-2 text-[11px] font-medium text-[#6B7280]">
+                  <span className="inline-flex h-6 items-center rounded-md border border-[#E5E7EB] px-2 text-[11px] font-medium text-[#4B5563]">
                     Listo
                   </span>
                 )}
@@ -56,14 +56,14 @@ export function SystemMock() {
           </ul>
           <div className="mt-3 grid grid-cols-2 gap-2">
             <div className="rounded-lg border border-[#E5E7EB] bg-white px-3 py-2.5">
-              <p className="text-[11px] text-[#6B7280]">Alertas y predicciones</p>
+              <p className="text-[11px] text-[#4B5563]">Alertas y predicciones</p>
               <p className="mt-0.5 text-[13px] font-semibold">Quiebre de stock en 2 días</p>
               <p className="mt-0.5 text-[11px] font-medium text-[#047857]">Base Norte · avisado</p>
             </div>
             <div className="rounded-lg border border-[#E5E7EB] bg-white px-3 py-2.5">
-              <p className="text-[11px] text-[#6B7280]">Resumen ejecutivo</p>
+              <p className="text-[11px] text-[#4B5563]">Resumen ejecutivo</p>
               <p className="mt-0.5 text-[13px] font-semibold">Generado con IA</p>
-              <p className="mt-0.5 text-[11px] text-[#6B7280]">Semana 40 · listo a las 6:00</p>
+              <p className="mt-0.5 text-[11px] text-[#4B5563]">Semana 40 · listo a las 6:00</p>
             </div>
           </div>
         </div>
